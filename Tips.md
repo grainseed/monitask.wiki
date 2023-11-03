@@ -1,7 +1,7 @@
 # shortcuts
 In case the plug-in is activated to display the Monitask toolbar, you can use the following shortcut keys to perform the following operations:
 
-* ** Q **: Enter the state of feature pickup and display the type labeling side window.
+* **Q**: Enter the state of feature pickup and display the type labeling side window.
 * **E** : End the feature range pickup, finish outlining the feature patch range, and wait for determining the labeling type.
 * **ESC**: Cancel the feature range pickup.
 *** C **：Return to feature range pickup operation, every time you key in, you will go back one step, and cannot be restored.
