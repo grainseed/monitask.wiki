@@ -14,22 +14,29 @@ In case the plug-in is activated to display the Monitask toolbar, you can use th
 
 # Tricks
 **small parcels first, large ones later**
+
 Choose to use the display resolution as the image resolution for determining the work area, first zoom in according to the large-scale requirements of the image detail acquisition requirements of the finer patches, and then reduce the image acquisition of a larger area, the boundary of the relatively low precision requirements of the features of the patches.
 
 **Clear first, fuzzy later**
+
 First collect map patches with clearer boundaries, and then collect feature patches with fuzzy boundaries.
 
 **First known, then unknown**
+
 Collect map plots with clearer feature types first, and then collect map plots whose feature types are not easy to be determined.
 
 **same type first, then different types**
+
 Collect plots belonging to the same labeling type first, and then collect plots of other labeling types, so as to be more efficient in selecting labeling types.
 
 **Linear feature first, then piecewise**
+
 Collect line feature map first, and then collect sheet feature map, which is conducive to controlling the effect of line feature collection.
 
 **Exhaustion first, then shaping**
+
 Collect the required feature maps first, and then edit and organize the collection results centrally, which is conducive to improving the collection efficiency.
 
 **detailed class first, then coarse class**
+
 Collect feature maps that can be clearly defined in detailed categories first, and then collect features that are difficult to define the types of small categories and can only define the types of coarse categories.
