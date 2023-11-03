@@ -104,3 +104,24 @@ Labeling types should have a certain degree of systematic, can be modified by ed
 
 ## Attribute modification of labeled parcels
 If you find that the type of the labeled parcels is wrong and needs to be modified, you should first select the vector map class layer, switch to the editable state, select the parcels, and then double-click the target label in the label list again to complete the modification.
+
+# Advanced Operations
+## Change Detection
+Clicking on the toolbar icon 
+![image](https://github.com/grainseed/monitask/assets/12957225/9a73f1e2-19e0-419e-ac7e-0fc32ea7a9f9)
+ makes the change detection active. In this state, as the display range of the image window changes, the similarity between the two image phases will be automatically chunked to calculate the similarity between the two phases and displayed in the cd_results layer, with areas of lower similarity being more transparent, indicating that there is a greater likelihood of a change occurring, making it easier for the user to detect the actual change.
+This feature is currently experimental and is for reference use only. At present, it cannot effectively exclude seasonal changes in vegetation and changes in image characteristics of buildings due to light direction, etc. It will be gradually improved.
+
+## Label or Classification system optimization
+Click the Label Check icon 
+![image](https://github.com/grainseed/monitask/assets/12957225/afc00aae-6f1b-4ef8-8ce1-eec8c35ee832)
+on the toolbar to display the Label Check window on the right side of the screen. In this state, when you select the collected patch, the upper part of the Label Check window will display the information of the labeling type of the patch and intercept the image blocks within the core range of the patch, which is convenient for the subsequent cross-referencing and checking.
+There are three types of analysis operations listed in the drop-down combo box under the image block, corresponding to "Same Object Different Spectrum", "Same Spectrum Different Objects" and "Similar Cluster Analysis".
+1. The "homogeneous" refers to the maps that have the same labeling type as the currently selected map, but the image features are different.
+2. "Same Spectrum, Different Objects" refers to the plots that have similar image characteristics with the currently selected plots, but with different labeling types.
+3. "Similar Cluster Analysis", refers to the cluster analysis of plots with the same labeling type as the current plots based on image features, to explore whether the labeling type needs to be divided to a finer degree in order to establish the lower class.
+
+Select the analysis to be performed, click the Run button, and the results will be listed in the list at the bottom of the window.
+1. The results of the "Similarities and Differences" analysis show all similar plots with similarity below the Similarity Threshold set in the Odd Sample tab. Double-click on a record in the list and the position of the working window will be switched to the corresponding plot, making it easier for the user to compare and contrast the plots.
+2. The result of "Same Spectrum Dissimilarities" shows all dissimilarity plots whose similarity is higher than the Similarity Threshold value set in the Odd Sample tab, double-click on the record in the list, and the position of the working window will be switched to the corresponding plot, which is convenient for the user to compare and view.
+3. The result of "Similarity Cluster Analysis" shows the cluster analysis results of all similar plots, cluster ID indicates the corresponding cluster of the plot, -1 indicates that it does not belong to any cluster, and other values are the same, which means it belongs to the same cluster. Users can refer to the cluster situation to determine whether it is necessary to subdivide the annotation type. As with the above operations, it is possible to localize to each plot and view the plot as an image. There are several methods available for cluster analysis, and the relevant input parameters can also be adjusted. In the Cluster On drop-down box, you can set whether the object of clustering is a typical area within the patch (Local Sample) or the whole patch (Whole Parcel), and the clustering method has Optics, HDBSCAN and DBSCAN to choose from. Other parameters can be adjusted according to the clustering method, and the meanings of the parameters can be obtained by placing the mouse over the hints displayed on the parameter names.
