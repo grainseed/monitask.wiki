@@ -6,7 +6,7 @@ In case the plug-in is activated to display the Monitask toolbar, you can use th
 * **W** : End the feature range pickup, finish outlining the feature patch range, and label it as the last used label type (new in v0.9.2).
 * **ESC**: Cancel the feature range pickup.
 * **Shift+ESC**: Cancel the feature range pickup, and reset the working extent (new in v0.9.2).
-*** C **：Return to feature range pickup operation, every time you key in, you will go back one step, and cannot be restored.
+* ** C **：Return to feature range pickup operation, every time you key in, you will go back one step, and cannot be restored.
 * **1** ： Expand several pixels uniformly around the currently picked up feature range, the number of pixels to be expanded in each step is set in the Mask Related tab in Advanced, the default is 1 pixel.
 * **2** : Shrink the current picked feature range inward evenly by a number of pixels, the number of pixels to be shrunk in each step is set in the Mask Related tab in Advanced, the default is 1 pixel.
 * **X** ：According to the settings, extract the relevant attribute values corresponding to the spatial location from the relevant external data sources for the target attributes and fill them into the layer attribute items of the currently saved patch data.
